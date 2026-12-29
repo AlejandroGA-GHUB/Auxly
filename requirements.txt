@@ -1,4 +1,7 @@
 discord.py[voice]>=2.4
+# davey encrypts voice audio. discord.py (2.7.1) doesn't support 0.2+ yet: the
+# bot joins and queues normally but plays silence, with no error anywhere.
+davey>=0.1.0,<0.2.0
 yt-dlp>=2025.1.1
 yt-dlp-ejs>=0.8
 spotipy>=2.24

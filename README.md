@@ -257,8 +257,14 @@ Discord, `a!devhelp` lists them all.
 
 ## Troubleshooting
 
-- **Bot joins but no sound** → make sure FFmpeg is on PATH and restart the
-  bot.
+- **Bot joins and says "Now playing" but there's no sound** → shut the bot
+  down, run `setup.bat` again, then start it. Installs made before v1.4.2
+  could pick up a voice encryption package (`davey` 0.2 or newer) that
+  discord.py doesn't support yet, which plays silence without any error. If
+  it's still silent, make sure the bot has the *Speak* permission in that
+  voice channel and isn't server-muted.
+- **Songs skip with "ffmpeg was not found"** → make sure FFmpeg is on PATH
+  and restart the bot.
 - **`a!` commands ignored** → enable *Message Content Intent* (setup step
   2.3).
 - **Spotify albums/playlists fail** → fill in the Spotify credentials in
